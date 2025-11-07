@@ -91,7 +91,7 @@ a{
 /* ================== main-home-content styling ==================== */
 
 .photo-name{
-    background: linear-gradient(rgba(0, 0, 0, 0.164), rgba(0, 0, 0, 0.164));
+    background: linear-gradient(rgba(6, 90, 92, 0.94), rgba(3, 56, 54, 0.589));
     height: 45vh;
     display: flex;
     justify-content: space-around;
@@ -110,11 +110,15 @@ a{
     margin: 0 auto;
     box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.192);
     border-radius: 20px;
+        font-size: 1.5rem;
+
 }
 .photo img{
     height: 40vh;
     width: 60%;
     border-radius: 10px 10px 0 0;
+     border-radius: 20px;
+     box-shadow: 10px 5px 5px rgba(7, 7, 7, 0.768);
 }
 .photo{
     width: 40%;
@@ -173,7 +177,6 @@ a{
     width: 90%;
 }
 .info p{
-    font-size: 2rem;
     padding: 1rem;
     line-height: 2.5rem;
 }
@@ -286,6 +289,7 @@ a{
 .contact-entity5{
     float: right;
     width: 33.33%;
+    font-size: 5px;
 }
 .contact-links::after{
     content: "";
@@ -337,7 +341,7 @@ a{
 /* ===================== about page styling ===================== */
 .about-info{
     text-align: center;
-    background: linear-gradient(rgba(92, 235, 251, 0.438), rgba(92, 235, 251, 0.438));
+    background: linear-gradient(rgba(6, 90, 92, 0.94), rgba(3, 56, 54, 0.589));
     margin: 4rem 10rem;
     border-radius: 20px;
     box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.192);
@@ -354,7 +358,7 @@ a{
     padding: 2rem 0;
 }
 .about-info .about-para p{
-    font-size: 2.5rem;
+    font-size: 2rem;
     margin: 0 2rem;
     text-align: left;
     line-height: 200%;
@@ -373,7 +377,7 @@ a{
 /* ===================== resume page styling ====================== */
 .resume-info{
     text-align: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.227), rgba(0, 0, 0, 0.235)) ,url('../Images/resume_background.jpg');
+    background: linear-gradient(rgba(6, 90, 92, 0.94), rgba(3, 56, 54, 0.589)) ,url('../Images/resume_background.jpg');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -385,7 +389,10 @@ a{
     color: white;
 }
 .resume-info .resume-page .heading{
-    font-size: 4rem;
+    font-size: 5rem;
+    text-shadow: 2px 3px black;
+    font-family: cursive;
+
 }
 .resume-page .resume-para{
     font-size: 2rem;
@@ -406,7 +413,7 @@ a{
 /* ================================= project page styling =================== */
 .project-info{
     text-align: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.424), rgba(0, 0, 0, 0.424)) ,url('../Images/projects_background.jpg');
+    background: linear-gradient(rgba(0, 0, 0, 0.796), rgba(0, 0, 0, 0.708)) ,url('../Images/projects_background.jpg');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -456,7 +463,7 @@ a{
 /* =================== certificate page styling ==================== */
 .certification-info{
     text-align: center;
-    background: linear-gradient(rgba(92, 235, 251, 0.438), rgba(92, 235, 251, 0.438));
+    background: linear-gradient(rgba(3, 14, 16, 0.54), rgba(4, 103, 108, 0.732));
     margin: 4rem 10rem;
     border-radius: 20px;
     box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.192);
